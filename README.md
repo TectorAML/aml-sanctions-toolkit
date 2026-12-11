@@ -1,6 +1,6 @@
 # sanctions-toolkit
 
-[![CI](https://github.com/ara-avetisyan-git/aml-sanctions-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/ara-avetisyan-git/aml-sanctions-toolkit/actions)
+[![CI](https://github.com/TectorAML/aml-sanctions-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/TectorAML/aml-sanctions-toolkit/actions)
 
 Small, auditable command-line tools for working with the **UN Security Council Consolidated Sanctions List**:
 
@@ -17,7 +17,7 @@ documented in [docs/METHODOLOGY.md](docs/METHODOLOGY.md).
 ## Install
 
 ```bash
-git clone https://github.com/ara-avetisyan-git/aml-sanctions-toolkit.git
+git clone https://github.com/TectorAML/aml-sanctions-toolkit.git
 cd aml-sanctions-toolkit
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
